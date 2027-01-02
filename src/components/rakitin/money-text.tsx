@@ -1,12 +1,5 @@
 import { cn } from "@/lib/utils";
-
-export function formatRupiah(amount: number): string {
-  const abs = Math.abs(Math.round(amount));
-  const formatted = new Intl.NumberFormat("id-ID", {
-    maximumFractionDigits: 0,
-  }).format(abs);
-  return amount < 0 ? `-Rp${formatted}` : `Rp${formatted}`;
-}
+import { formatRupiah } from "@/lib/domain/money";
 
 export function MoneyText({
   amount,
